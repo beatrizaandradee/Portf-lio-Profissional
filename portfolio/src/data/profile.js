@@ -1,7 +1,4 @@
-// =====================================================================
-//  EDITE AQUI: seus dados pessoais, links e textos do "Sobre Mim".
-//  Todo texto que aparece no site tem versão em português (pt) e inglês (en).
-// =====================================================================
+
 
 export const profile = {
   name: 'Beatriz Almeida Andrade',
