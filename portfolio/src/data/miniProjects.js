@@ -1,12 +1,4 @@
-// =====================================================================
-//  EDITE AQUI: mini projetos (projetos menores e exercícios).
-//  Para incluir um repositório que você JÁ TEM no GitHub, copie um item
-//  e troque nome, descrição, tecnologias, imagem e links.
-//  - live: endereço do app. Os 5 mini projetos ficam DENTRO deste site,
-//    na pasta public/mini-projetos/, e abrem numa janela no próprio portfólio.
-//    Para um repositório externo, use o link completo (https://...).
-//  - repo: link do código no GitHub
-// =====================================================================
+
 
 const PAGES = '/mini-projetos'
 const REPO = 'https://github.com/beatrizaandradee/portfolio/tree/main/public/mini-projetos'
