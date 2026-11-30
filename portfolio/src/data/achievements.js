@@ -1,7 +1,4 @@
-// =====================================================================
-//  EDITE AQUI: prêmios e certificados.
-//  Coloque os PDFs/imagens em /public/certificados/ e /public/img/
-// =====================================================================
+
 
 export const awards = [
   {
