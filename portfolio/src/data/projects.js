@@ -1,9 +1,3 @@
-// =====================================================================
-//  EDITE AQUI: seus projetos.
-//  - "date" no formato 'AAAA-MM-DD' (ou 'AAAA-MM'): a linha do tempo ordena sozinha.
-//  - "image": GIF/print em /public/projects/
-//  - "repo": link do repositório; "demo": link do site publicado ('' se não tiver)
-// =====================================================================
 
 const GH = 'https://github.com/beatrizaandradee'
 
